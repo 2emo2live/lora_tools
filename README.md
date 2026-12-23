@@ -1,6 +1,6 @@
 # ДЗ 3. LoRA: tool calling
 
-Иван Семенов, группа М05-512д
+Семенов Иван Алексеевич, группа М05-512д
 
 Адаптер: https://huggingface.co/2Emo2Live/hw3_adapter/tree/main
 
